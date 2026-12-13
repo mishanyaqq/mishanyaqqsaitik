@@ -19,9 +19,7 @@ main{
   background-size: cover;
 	border: 10px solid #04b42a;
 	margin-top: 10.5%;
-	padding: 3.5em 4em;
-  width: 50%;
-  float: right;
+	padding: 3.5em;
 }
 a{
   img{
